@@ -1,0 +1,17 @@
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.env
+.env.*
+*.xpt
+*.XPT
+*.pkl
+*.joblib
+*.pt
+*.pth
+*.ckpt
+*.zip
+ALMORI_MORI_RFormer_v4_*/
+MORI_Completion_*/
+data/raw/
+data/*.csv
