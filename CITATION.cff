@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this research software, please cite the associated manuscript and the Git commit used."
+title: "Clinical-Role Representation Learning for Renal Abnormality Assessment: A Systematic Study of Robustness, Generalization, and Interpretability"
+type: software
+authors:
+  - family-names: Omor
+    given-names: Azizul Hakim
+  - name: Al-Amain
+  - family-names: Shibly
+    given-names: Md. Zubayer Ahmad
+  - family-names: Muyeba
+    given-names: Daniel
+  - family-names: Muyeba
+    given-names: Maybin K.
+repository-code: "https://github.com/AzizulHakim00/Renal-Abnormality-Assessment"
+keywords:
+  - NHANES
+  - renal abnormality
+  - clinical-role representation
+  - missingness
+  - model robustness
+  - explainable AI
